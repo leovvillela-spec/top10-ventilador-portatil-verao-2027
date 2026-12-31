@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://leovvillela-spec.github.io/top10-ventilador-portatil-verao-2027/sitemap.xml
+
+
+
